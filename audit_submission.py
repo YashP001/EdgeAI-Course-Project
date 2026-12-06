@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,hashlib,ast,nbformat,re
 root=Path('.'); original=json.loads((root/'reference/original_sha256.json').read_text())
-protected=['team_audio.py','team_motion.py','speech_pool.npz','features.py','door_scene.py','export_model.py','score_scene.py','board_check.py','requirements.txt','TEAMS.csv']
+protected=['team_audio.py','team_motion.py','speech_pool.npz','features.py','door_scene.py','export_model.py','score_scene.py','board_check.py','requirements.txt','TEAMS.csv','board_link.py']
 checks={name:hashlib.sha256((root/name).read_bytes()).hexdigest()==original[name] for name in protected}
 assert all(checks.values()),checks
 functions=['quantise_tensor','calibrate','quantise','int_forward','fake_quant']
@@ -35,5 +35,6 @@ if build.exists():
   compiled=re.sub(r'^#line 1 .*\n','',compiled,count=1)
   assert compiled==(root/'doorbell_system'/name).read_text(),name
 firmware={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted((root/'doorbell_system').glob('*')) if p.is_file()}
+assert firmware==json.loads((root/'results/uploaded_firmware_sha256.json').read_text()),'Sketch differs from uploaded source manifest'
 result=dict(team=4,team_name='EdgeX',protected_original_files=checks,quantiser_functions_exact_ast_match=functions,full_valid_board_runs=4,notebook_code_cells_executed=True,frozen_models_verified=True,sketch_as_uploaded_sha256=firmware)
 (root/'results/submission_audit.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))

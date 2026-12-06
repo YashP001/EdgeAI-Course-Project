@@ -11,7 +11,8 @@
     "score_scene.py": true,
     "board_check.py": true,
     "requirements.txt": true,
-    "TEAMS.csv": true
+    "TEAMS.csv": true,
+    "board_link.py": true
   },
   "quantiser_functions_exact_ast_match": [
     "quantise_tensor",

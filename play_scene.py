@@ -32,7 +32,7 @@ import time
 
 import numpy as np
 
-from board_link import Board, frame
+from uart_transport import Board, frame
 from door_scene import scene_name
 from score_scene import score, show
 

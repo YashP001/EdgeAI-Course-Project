@@ -11,7 +11,7 @@ The laptop plays a synthetic day at the door: 16 kHz int16 audio and 50 Hz, six-
 On the prepared laptop, connect one data cable to the board's **COM/UART** port. Close Arduino Serial Monitor and any other program using that port. The final sketch is already uploaded.
 
 ```powershell
-cd 'E:\Edgeainew\final submission\edge_ai_project'
+cd 'E:\Edgeainew\FinalProject\edge_ai_project'
 .\.venv\Scripts\python.exe start_system.py --check
 .\.venv\Scripts\python.exe start_system.py --day 1
 ```
@@ -33,6 +33,8 @@ The battery API uses `http://127.0.0.1:8001`; the hub uses `http://127.0.0.1:801
 | Battery | Original Team 4 A1 checkpoint, copied unchanged into `battery_a1/` |
 
 Our five quantiser functions are reused exactly from Assignments 3–4. SIMD was faster in the hardware benchmarks, but we kept C for the frozen stream evaluation because its arithmetic matches the Python twin. Both models together keep up with the stream.
+
+The earlier gesture experiment favoured 8-bit PTQ: 111/120 correct, compared with 46/120 for PTQ2 and 75/120 for QAT2. The two-bit exports still occupied one byte per weight. That supports keeping 8-bit precision here. The new word model uses QAT8 and passed its held-out checks; we do not claim it beats an unmeasured word PTQ8 alternative.
 
 Wave/knock opens a six-second wake window. While awake, go rings, on/circle requests a message, stop/off cancels and shake raises an urgent alert. One command closes the window. Tilt toggles DND. Unknown words, silence and words heard while asleep do nothing.
 
@@ -63,7 +65,9 @@ The final day-1 board was busy for about 46.9 seconds of the 300-second stream (
 - `run_04_frozen_*.json`, `run_04_day2_frozen_*.json`: the four full board captures; matching `_score.json` files contain the scores.
 - `board_check.json`: flash/SRAM/PSRAM and C/ANSI/SIMD timings for both models.
 - `results/`: raw console logs, frozen settings/hashes, analysis and submission audit.
+- `board_link.py` is the untouched instructor transport. `uart_transport.py` keeps the fixed-read Windows workaround used by the extended scene player; CRC and loss checks are retained.
 - `LLM_LOG.md`: what the assistant did, what failed and what was corrected.
+- `REQUIREMENTS_CHECK.md`: requirement-by-requirement validation, documented template adaptations and the human tasks still pending.
 - `reference/`: the original instructor kit and its hashes. The original README is preserved there.
 
 ## Reproduce or rebuild
@@ -85,3 +89,5 @@ Do not rerun training just to view the notebook or demonstrate the system: that 
 ## Before 19 December
 
 The implementation and saved experiments are ready. Every member still needs to review the code, explain the complete path from samples to reply and confirm their actual contribution. The equal ownership split in the report is a review plan, not a claim that each person independently wrote assistant-generated code. The unseen-day live demo, viva and final submission happen on 19 December 2026; no future result or form submission is claimed here.
+
+The local workspace was reorganised on 6 December. Use the path above; old paths inside raw logs and compiler source-location records describe where the original measurements ran and have been preserved.

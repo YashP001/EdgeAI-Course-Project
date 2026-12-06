@@ -93,6 +93,7 @@ def main():
     para('Wave/knock wakes the door for six seconds. While awake, go rings, on/circle requests a message, stop/off cancels, and shake requests urgent attention. One command closes the wake window. Tilt toggles DND. The hub logs ring/message while DND is on but holds their notifications; urgent always passes through. Words heard while asleep, unknown words and silence do nothing.')
     heading('Chosen operating point')
     para('We train with the five quantiser functions reused from Assignments 3-4. Both models live in internal SRAM and use kernel C. This matches the twin arithmetic and is fast enough; we did not assume ESP-NN confidence scores would be identical. All four board comparisons use this same runtime. Only the gesture confidence threshold changes, from 0.8 to 0.6, selected on day 1 and frozen before evaluating day 2.')
+    para('Earlier gesture results supported 8-bit PTQ: 111/120 correct versus 46/120 for PTQ2 and 75/120 for QAT2; two-bit exports still used one byte per weight. We therefore keep 8-bit precision. The new word QAT8 model passed held-out checks; we do not claim it beats an unmeasured word PTQ8 alternative.')
     para('All data is retained: 720 augmented word training clips / 72 held-out clips and 600 gesture training windows / 120 held-out windows. Normalisation and calibration use training data only. This report is assistant-prepared for team review; roles on page 8 are review ownership, not fabricated claims of independent student coding.')
 
     # PAGE 2
@@ -107,6 +108,7 @@ def main():
     para('Lowering the gesture threshold catches more real visitors and downstream commands, but accepts more false wakes. Per-hour figures use streamed time: one false wake in 300 seconds is 12/hour. These are not forecasts of daily real-house rates. With only 35-36 reference actions, one additional match moves recall by about three percentage points.')
     agreements=[f"D{r['day']} {r['mode']}: {r['events_agreement']['matched_in_order_within_2ms']}/{r['events_agreement']['board']} detections, {r['actions_agreement']['matched_in_order_within_2ms']}/{r['actions_agreement']['board']} actions" for r in rows]
     para('Twin/board comparisons (same labels in order, within 2 ms): '+'; '.join(agreements)+'. Classification accuracy on isolated held-out examples is different from stream precision/recall: sliding windows include transitions, wake gating, agreement requirements and cooldowns.')
+    para('Laptop wall time / maximum send lateness: '+ '; '.join(f"D{r['day']} {r['mode']}: {r['laptop_wall_s']:.1f} s / {1000*r['late_max_s']:.0f} ms" for r in rows)+'. Small scheduling delays did not accumulate into a slower-than-real-time day. This is separate from event-detection delay.')
 
     # PAGE 3
     page(); title('Measured cost and memory')
@@ -194,7 +196,7 @@ def main():
     page(); title('Reproducibility, debugging and LLM log')
     table([['Observed issue / review finding','What we did'],
       ['Windows/native USB problems in the earlier assignments','Carried forward documented UART support. The project demo and all full runs use the same COM/UART path; native USB is not claimed repaired.'],
-      ['Template changes serial settings around reads while another thread sends','Used fixed 0.1 s OS reads and logical command deadlines. Fragmentation, text replies and corrupt-frame counting have independent fixture tests. No CRC/loss check was weakened.'],
+      ['Template changes serial settings around reads while another thread sends','Restored board_link.py exactly; uart_transport.py supplies the tested fixed 0.1 s OS reads and logical deadlines to the extended player. Fragmentation, text and corrupt-frame checks pass. CRC/loss checks are retained.'],
       ['Battery hub port 8000 already used by Docker/WSL','Left it alone. Our battery API uses 8001 and hub 8010, both loopback only. The demo helper supplies the actual URL.'],
       ['First demo model hears words that were not said','Retained the VALID 60-second domain-shift run. Trained the word model with Team 4 variants; no examples were dropped to hide poor results.'],
       ['Firmware bytes_out excludes its final summary frame','Kept the firmware measurements intact and added the calculated S-frame length in analysis. Reported counts explicitly exclude physical USB packet overhead.'],

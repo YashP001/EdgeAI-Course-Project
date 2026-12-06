@@ -1,0 +1,41 @@
+INFO:     Started server process [22472]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61474 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61477 - "POST /start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61477 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61477 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61482 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61482 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61489 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61489 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61492 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61492 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56396 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56396 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56399 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56399 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56402 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56402 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56402 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56406 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56406 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56409 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50999 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61114 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61117 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61119 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61119 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61119 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61124 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61124 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61127 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61127 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61132 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61135 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61135 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61145 - "POST /event HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61145 - "POST /event HTTP/1.1" 200 OK

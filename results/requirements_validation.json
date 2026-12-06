@@ -1,0 +1,102 @@
+{
+  "team": 4,
+  "team_name": "EdgeX",
+  "technical_checks": [
+    {
+      "requirement": "Correct team and original data",
+      "status": "PASS",
+      "evidence": "Team 4 / EdgeX; four names match TEAMS.csv. Eleven protected source/data hashes pass."
+    },
+    {
+      "requirement": "Own quantiser and notebook outputs",
+      "status": "PASS",
+      "evidence": "Five function AST hashes match Assignments 3-4. Every notebook code cell executed without error."
+    },
+    {
+      "requirement": "Day-1-only improvement and freeze",
+      "status": "PASS",
+      "evidence": "Only gest_thr changes, 0.8 to 0.6. Notebook selection/freeze precedes day-2 evaluation; model hashes match."
+    },
+    {
+      "requirement": "Two quantised models",
+      "status": "PASS",
+      "evidence": "Word QAT8 and gesture PTQ8 have correct inputs, int8 weights, int32 biases and positive scales."
+    },
+    {
+      "requirement": "Placement and kernels",
+      "status": "PASS",
+      "evidence": "All 18 model/place/kernel combinations have warm/cold measurements. Report explains SRAM/C choice."
+    },
+    {
+      "requirement": "Four full valid runs and twin agreement",
+      "status": "PASS",
+      "evidence": "All samples, 30001 packets and 14999 feature frames per run. No CRC, sequence, output-frame or resync loss. All emitted events/actions match the twin within 2 ms."
+    },
+    {
+      "requirement": "Door rules, DND and real battery replies",
+      "status": "PASS",
+      "evidence": "122 saved replies replayed independently: correct visitor count, DND notification rule and real A1 checkpoint prediction. No mock or missing reply."
+    },
+    {
+      "requirement": "Evaluation and cost arithmetic",
+      "status": "PASS",
+      "evidence": "Original scorer reproduces all four saved scores. Byte counts and idle-once energy arithmetic agree with analysis."
+    },
+    {
+      "requirement": "Eight-page report",
+      "status": "PASS",
+      "evidence": "System/rules, model choice, complete cost table, energy/battery reasoning, four evaluations, improvement, three errors, four responsible-AI answers and LLM assistance are present. Contribution completion remains unconfirmed."
+    },
+    {
+      "requirement": "Reorganised-path hardware rehearsal",
+      "status": "PASS",
+      "evidence": "A separate 60-second real-board run passed using the unchanged compatibility class in uart_transport.py, with real A1 replies. The restored original board_link.py also returned INFO. Full evaluation runs remain separate."
+    },
+    {
+      "requirement": "Public GitHub deliverables",
+      "status": "PASS",
+      "evidence": "Anonymous GitHub access succeeds; all required code/model/notebook/run/benchmark files and PDF are published."
+    }
+  ],
+  "runs": [
+    {
+      "day": 1,
+      "mode": "baseline",
+      "actions_correct": 23,
+      "actions_true": 36,
+      "late_max_ms": 7.0
+    },
+    {
+      "day": 1,
+      "mode": "final",
+      "actions_correct": 30,
+      "actions_true": 36,
+      "late_max_ms": 0.0
+    },
+    {
+      "day": 2,
+      "mode": "baseline",
+      "actions_correct": 26,
+      "actions_true": 35,
+      "late_max_ms": 0.0
+    },
+    {
+      "day": 2,
+      "mode": "final",
+      "actions_correct": 30,
+      "actions_true": 35,
+      "late_max_ms": 0.0
+    }
+  ],
+  "documented_adaptations": [
+    "All eleven protected root source/data files, including board_link.py, match the kit exactly. The permitted play_scene.py extension imports a separate uart_transport.py helper with the already-tested Windows fixed-read workaround; protocol and CRC/loss checks are unchanged.",
+    "The sketch adds USB/UART selection and memory-size INFO fields; inference/rule maths is retained. Its source/build correspondence was audited.",
+    "Core 3.3.5 is within the permitted 3.x family. Hub port 8010 replaces occupied port 8000. Templates are explicitly allowed. Energy is a datasheet estimate, not measured current."
+  ],
+  "pending_human_requirements": [
+    "Each member must complete their assigned review, confirm actual contributions and explain the whole system. Assigned roles do not prove completed review or independent authorship.",
+    "Perform the instructor-provided unseen-day live run and viva on 19 December 2026. Future detection quality cannot be certified in advance.",
+    "Submit the PDF and public GitHub link through the announced submission process."
+  ],
+  "verdict": "Technical evidence passes. Human review, actual-contribution confirmation, unseen-day assessment and submission remain pending."
+}

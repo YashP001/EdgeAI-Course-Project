@@ -30,8 +30,7 @@ def frame(kind, seq, payload=b""):
 
 class Board:
     def __init__(self, port, timeout=5.0):
-        self.command_timeout = timeout
-        self.s = serial.Serial(port, 921600, timeout=0.1, write_timeout=5)
+        self.s = serial.Serial(port, 921600, timeout=timeout)
         self.rx = bytearray(); self.bad_frames = 0; self.resyncs = 0
         time.sleep(0.3)
         self.s.reset_input_buffer()
@@ -46,13 +45,15 @@ class Board:
     def cmd(self, line, timeout=None):
         """Send one text command, return the one-line answer."""
         self.s.write((line + "\n").encode())
-        deadline = time.monotonic() + (timeout or self.command_timeout)
-        raw = bytearray()
-        while time.monotonic() < deadline:
-            raw.extend(self.s.readline())
-            if raw.endswith(b"\n"):
-                return raw.decode(errors="replace").strip()
-        raise TimeoutError(f"no complete answer to {line!r}")
+        old = self.s.timeout
+        if timeout: self.s.timeout = timeout
+        try:
+            while True:
+                r = self.s.readline().decode(errors="replace").strip()
+                if not r: raise TimeoutError(f"no answer to {line!r}")
+                if r: return r
+        finally:
+            self.s.timeout = old
 
     def info(self):
         r = self.cmd("INFO")
@@ -74,7 +75,11 @@ class Board:
             f = self._parse()
             if f: return f
             if time.monotonic() > deadline: raise TimeoutError("the board stopped answering")
-            chunk = self.s.read(max(1, self.s.in_waiting))
+            old = self.s.timeout; self.s.timeout = 0.1
+            try:
+                chunk = self.s.read(max(1, self.s.in_waiting))
+            finally:
+                self.s.timeout = old
             if chunk: self.rx += chunk
 
     def _parse(self):

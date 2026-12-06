@@ -28,3 +28,16 @@ Tooling mistakes were also recorded: an initial relative ZIP path failed before 
 The one-command launcher passed a separate 60-second real-board rehearsal, starting its own A1/hub services on alternate ports and cleaning them up afterwards. It did not replace the full evaluation runs. The eight-page PDF was rendered and inspected. The public final-project repository was created only after the user's explicit approval.
 
 Assistance covered implementation, training, board measurements, analysis and report drafting. The team handled physical connections in the shared session and must review, practise, confirm actual contributions and perform the live unseen-day assessment. No personal student learning statement, future viva success or submitted form is fabricated.
+
+
+## Requirement audit and workspace organisation — 6 December 2026
+
+The user requested a full compliance check and clear folders for every assignment. A before-move inventory hashed 1,365 source/data/model/report files; all hashes were verified after moving them. Assignment 1's linked Git worktree was repaired. The moved local virtual environments had activation paths, console launchers and notebook kernels repaired. Historical measurement logs and compiler paths were preserved. The initial PowerShell move left empty hidden directories behind; a Force move archived that empty shell without deleting project files.
+
+The requirement audit found that board_link.py was marked No edits in the kit. Its original bytes were restored. The exact tested transport implementation now lives in uart_transport.py, imported by the permitted scene-player extension; the Board class arithmetic/protocol is unchanged. This is a packaging correction, not a new performance improvement or retuning. A fresh board rehearsal checks this path. All eleven protected root files now match the kit. The sketch remains exactly as uploaded, including the documented UART/INFO adaptation.
+
+The original scorer reproduced all four full-run score files after normalising JSON tuple/list representation. An initial audit assertion compared in-memory tuples to JSON lists directly; fixing the comparison corrected the checker, not the measured result. All 122 full-run hub replies were independently replayed against the unchanged Team 4 battery checkpoint and DND notification rules. The report now explicitly connects its model choice to the prior two-bit results and records measured laptop send lateness. No models or thresholds were changed.
+
+The user asked the assistant to allocate balanced roles. Those assignments remain clearly labelled review ownership; completed student reviews and actual authorship were not invented. The future unseen-day demo, viva and final submission remain pending.
+
+Final checks after the packaging correction: the separate 60-second run_04_final_validation.json was VALID with real A1 replies; the restored instructor board_link.py also returned INFO successfully. All 290 inventoried data/model/archive files retained their hashes. The frozen models, uploaded sketch and four full report runs were unchanged.

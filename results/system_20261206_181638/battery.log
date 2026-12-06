@@ -1,0 +1,41 @@
+INFO:     Started server process [8100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61466 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61478 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61480 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61481 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61483 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61484 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61490 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61491 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61493 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56395 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56397 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56398 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56400 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56401 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56403 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56404 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56405 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56407 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56408 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56410 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50997 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51000 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51004 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61115 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61118 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61120 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61121 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61122 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61125 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61126 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61128 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61129 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61133 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61136 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61139 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61146 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61147 - "POST /predict HTTP/1.1" 200 OK

@@ -2,7 +2,7 @@
 import struct
 import unittest
 import zlib
-from board_link import Board
+from uart_transport import Board
 
 class Port:
     def __init__(self,data=b'',lines=()): self.data=bytearray(data); self.lines=iter(lines)

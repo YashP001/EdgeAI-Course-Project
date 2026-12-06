@@ -1,0 +1,18 @@
+INFO:     Started server process [4564]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50079 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50091 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50093 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50094 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50096 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50098 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50100 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50101 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50103 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50116 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50118 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50120 - "POST /predict HTTP/1.1" 200 OK
