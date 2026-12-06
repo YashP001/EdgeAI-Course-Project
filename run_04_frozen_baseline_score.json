@@ -1,0 +1,213 @@
+{
+  "word": {
+    "true": 16,
+    "found": 16,
+    "correct": 13,
+    "missed": 3,
+    "false": 3,
+    "recall": 0.812,
+    "precision": 0.812,
+    "latency_avg_s": 0.529,
+    "missed_list": [
+      [
+        97.198,
+        "go"
+      ],
+      [
+        176.134,
+        "go"
+      ],
+      [
+        245.402,
+        "go"
+      ]
+    ],
+    "false_list": [
+      [
+        120.39,
+        "go"
+      ],
+      [
+        121.59,
+        "go"
+      ],
+      [
+        199.59,
+        "go"
+      ]
+    ]
+  },
+  "gesture": {
+    "true": 23,
+    "found": 23,
+    "correct": 17,
+    "missed": 6,
+    "false": 6,
+    "recall": 0.739,
+    "precision": 0.739,
+    "latency_avg_s": 0.616,
+    "missed_list": [
+      [
+        25.684,
+        "wave"
+      ],
+      [
+        54.154,
+        "knock"
+      ],
+      [
+        77.831,
+        "knock"
+      ],
+      [
+        152.745,
+        "knock"
+      ],
+      [
+        173.205,
+        "wave"
+      ],
+      [
+        185.272,
+        "wave"
+      ]
+    ],
+    "false_list": [
+      [
+        48.6,
+        "tilt"
+      ],
+      [
+        79.2,
+        "circle"
+      ],
+      [
+        129.0,
+        "shake"
+      ],
+      [
+        157.8,
+        "circle"
+      ],
+      [
+        174.4,
+        "tilt"
+      ],
+      [
+        278.2,
+        "knock"
+      ]
+    ]
+  },
+  "actions": {
+    "true": 36,
+    "taken": 26,
+    "correct": 23,
+    "missed": 13,
+    "false": 3,
+    "recall": 0.639,
+    "precision": 0.885,
+    "latency_avg_s": 0.612,
+    "per_action": {
+      "cancel": {
+        "true": 5,
+        "correct": 5,
+        "false": 0
+      },
+      "dnd": {
+        "true": 3,
+        "correct": 3,
+        "false": 2
+      },
+      "message": {
+        "true": 6,
+        "correct": 2,
+        "false": 0
+      },
+      "ring": {
+        "true": 4,
+        "correct": 1,
+        "false": 0
+      },
+      "urgent": {
+        "true": 1,
+        "correct": 1,
+        "false": 0
+      },
+      "visitor": {
+        "true": 17,
+        "correct": 11,
+        "false": 1
+      }
+    },
+    "missed_list": [
+      [
+        25.684,
+        "visitor"
+      ],
+      [
+        28.366,
+        "message"
+      ],
+      [
+        54.154,
+        "visitor"
+      ],
+      [
+        57.648,
+        "message"
+      ],
+      [
+        77.831,
+        "visitor"
+      ],
+      [
+        80.595,
+        "message"
+      ],
+      [
+        97.198,
+        "ring"
+      ],
+      [
+        152.745,
+        "visitor"
+      ],
+      [
+        155.764,
+        "message"
+      ],
+      [
+        173.205,
+        "visitor"
+      ],
+      [
+        176.134,
+        "ring"
+      ],
+      [
+        185.272,
+        "visitor"
+      ],
+      [
+        245.402,
+        "ring"
+      ]
+    ],
+    "false_list": [
+      [
+        48.6,
+        "dnd"
+      ],
+      [
+        174.4,
+        "dnd"
+      ],
+      [
+        278.2,
+        "visitor"
+      ]
+    ]
+  },
+  "false_wakes_per_hour": 12.0
+}

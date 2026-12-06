@@ -1,0 +1,163 @@
+{
+  "team": 4,
+  "selected_on_day": 1,
+  "model_hashes": {
+    "model_word.npz": "ad8884b8f2531c04737f1a736265125b8d983ea544db163f35cb7b99650775ae",
+    "model_gesture.npz": "8ded6ecc2cb45e8d124eec94b20b659aba445621a34726f780998928af1eacf8"
+  },
+  "baseline_settings": {
+    "word_hop": 10,
+    "word_thr": 0.8,
+    "word_need": 2,
+    "word_cool": 1.0,
+    "gest_hop": 10,
+    "gest_thr": 0.8,
+    "gest_need": 2,
+    "gest_cool": 2.0,
+    "awake": 6.0
+  },
+  "final_settings": {
+    "word_hop": 10,
+    "word_thr": 0.8,
+    "word_need": 2,
+    "word_cool": 1.0,
+    "gest_hop": 10,
+    "gest_thr": 0.6,
+    "gest_need": 2,
+    "gest_cool": 2.0,
+    "awake": 6.0
+  },
+  "single_change": {
+    "gest_thr": 0.6
+  },
+  "objective": "day1 action F1, then precision, then fewer false wakes",
+  "day1_candidates": [
+    {
+      "change": {
+        "gest_thr": 0.6
+      },
+      "f1": 0.8448295857988166,
+      "recall": 0.833,
+      "precision": 0.857,
+      "false_wakes_per_hour": 36.0
+    },
+    {
+      "change": {
+        "gest_thr": 0.7
+      },
+      "f1": 0.8114932349323494,
+      "recall": 0.778,
+      "precision": 0.848,
+      "false_wakes_per_hour": 36.0
+    },
+    {
+      "change": {
+        "gest_cool": 3.0
+      },
+      "f1": 0.7666399499060739,
+      "recall": 0.639,
+      "precision": 0.958,
+      "false_wakes_per_hour": 0.0
+    },
+    {
+      "change": {
+        "gest_cool": 4.0
+      },
+      "f1": 0.7666399499060739,
+      "recall": 0.639,
+      "precision": 0.958,
+      "false_wakes_per_hour": 0.0
+    },
+    {
+      "change": {
+        "gest_need": 3
+      },
+      "f1": 0.7458252551020408,
+      "recall": 0.611,
+      "precision": 0.957,
+      "false_wakes_per_hour": 0.0
+    },
+    {
+      "change": {
+        "word_thr": 0.6
+      },
+      "f1": 0.7421456692913385,
+      "recall": 0.639,
+      "precision": 0.885,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "word_thr": 0.7
+      },
+      "f1": 0.7421456692913385,
+      "recall": 0.639,
+      "precision": 0.885,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "word_thr": 0.9
+      },
+      "f1": 0.7421456692913385,
+      "recall": 0.639,
+      "precision": 0.885,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "word_thr": 0.95
+      },
+      "f1": 0.7421456692913385,
+      "recall": 0.639,
+      "precision": 0.885,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "word_need": 1
+      },
+      "f1": 0.7388307692307692,
+      "recall": 0.667,
+      "precision": 0.828,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "word_need": 3
+      },
+      "f1": 0.6997599451303155,
+      "recall": 0.583,
+      "precision": 0.875,
+      "false_wakes_per_hour": 12.0
+    },
+    {
+      "change": {
+        "gest_thr": 0.9
+      },
+      "f1": 0.6784291725105189,
+      "recall": 0.556,
+      "precision": 0.87,
+      "false_wakes_per_hour": 24.0
+    },
+    {
+      "change": {
+        "gest_need": 4
+      },
+      "f1": 0.6666666666666666,
+      "recall": 0.5,
+      "precision": 1.0,
+      "false_wakes_per_hour": 0.0
+    },
+    {
+      "change": {
+        "gest_thr": 0.95
+      },
+      "f1": 0.6315401621223287,
+      "recall": 0.5,
+      "precision": 0.857,
+      "false_wakes_per_hour": 24.0
+    }
+  ],
+  "frozen_at_utc": "2026-12-06T12:01:26.969349+00:00"
+}

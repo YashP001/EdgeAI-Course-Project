@@ -1,0 +1,30 @@
+[
+  {
+    "day": 1,
+    "category": "missed_list",
+    "action": "ring",
+    "t": 97.198,
+    "nearby_events": []
+  },
+  {
+    "day": 1,
+    "category": "false_list",
+    "action": "visitor",
+    "t": 67.0,
+    "nearby_events": [
+      "gesture:wave@65.000 (0.990)",
+      "gesture:wave@67.000 (0.997)",
+      "word:stop@68.790 (0.983)"
+    ]
+  },
+  {
+    "day": 2,
+    "category": "missed_list",
+    "action": "dnd",
+    "t": 20.662,
+    "nearby_events": [
+      "gesture:circle@20.800 (0.879)",
+      "gesture:knock@23.200 (0.955)"
+    ]
+  }
+]

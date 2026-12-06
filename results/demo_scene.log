@@ -1,0 +1,97 @@
+word model demo (int8, flash, c) | gesture model demo (int8, flash, c)
+SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00
+playing 60 s of the door at 1.0x ...
+     1.19 s  heard word    stop    (0.96)
+     2.59 s  heard word    stop    (0.99)
+     3.20 s  heard gesture wave    (0.99)
+     3.20 s  ACTION VISITOR  (because of gesture:wave)
+     3.59 s  heard word    stop    (0.96)
+     3.59 s  ACTION CANCEL   (because of word:stop)
+     4.59 s  heard word    stop    (0.93)
+     5.59 s  heard word    stop    (1.00)
+     7.19 s  heard word    stop    (1.00)
+     8.39 s  heard word    stop    (0.97)
+     9.39 s  heard word    stop    (1.00)
+    10.39 s  heard word    stop    (1.00)
+    11.39 s  heard word    stop    (0.99)
+    12.39 s  heard word    stop    (0.98)
+    13.39 s  heard word    stop    (0.97)
+    14.00 s  heard gesture wave    (1.00)
+    14.00 s  ACTION VISITOR  (because of gesture:wave)
+    14.39 s  heard word    stop    (0.99)
+    14.39 s  ACTION CANCEL   (because of word:stop)
+    15.39 s  heard word    stop    (1.00)
+    16.39 s  heard word    stop    (1.00)
+    17.39 s  heard word    stop    (1.00)
+    18.39 s  heard word    stop    (0.98)
+    19.39 s  heard word    stop    (1.00)
+    20.99 s  heard word    stop    (0.99)
+    21.99 s  heard word    stop    (0.99)
+    22.99 s  heard word    stop    (0.99)
+    23.99 s  heard word    stop    (0.98)
+    24.99 s  heard word    stop    (0.96)
+    25.99 s  heard word    stop    (0.99)
+    26.99 s  heard word    stop    (0.93)
+    27.00 s  heard gesture wave    (1.00)
+    27.00 s  ACTION VISITOR  (because of gesture:wave)
+    27.99 s  heard word    stop    (0.93)
+    27.99 s  ACTION CANCEL   (because of word:stop)
+    28.99 s  heard word    stop    (1.00)
+    29.99 s  heard word    stop    (1.00)
+    30.99 s  heard word    stop    (0.99)
+    31.99 s  heard word    stop    (0.96)
+    33.59 s  heard word    stop    (0.97)
+    34.59 s  heard word    stop    (1.00)
+    35.59 s  heard word    stop    (1.00)
+    36.20 s  heard gesture wave    (0.82)
+    36.20 s  ACTION VISITOR  (because of gesture:wave)
+    36.59 s  heard word    stop    (0.99)
+    36.59 s  ACTION CANCEL   (because of word:stop)
+    37.59 s  heard word    stop    (0.95)
+    38.59 s  heard word    stop    (1.00)
+    39.59 s  heard word    stop    (0.98)
+    40.59 s  heard word    stop    (0.99)
+    41.59 s  heard word    stop    (1.00)
+    42.59 s  heard word    stop    (1.00)
+    43.59 s  heard word    stop    (1.00)
+    44.79 s  heard word    stop    (0.85)
+    45.79 s  heard word    stop    (0.93)
+    46.79 s  heard word    stop    (1.00)
+    46.80 s  heard gesture tilt    (1.00)
+    46.80 s  ACTION DND      (because of gesture:tilt)
+    47.79 s  heard word    stop    (0.99)
+    48.80 s  heard gesture shake   (1.00)
+    49.19 s  heard word    stop    (1.00)
+    50.19 s  heard word    stop    (0.99)
+    51.19 s  heard word    stop    (1.00)
+    52.19 s  heard word    stop    (1.00)
+    53.19 s  heard word    stop    (1.00)
+    54.19 s  heard word    stop    (0.88)
+    55.19 s  heard word    stop    (0.99)
+    55.80 s  heard gesture knock   (0.88)
+    55.80 s  ACTION VISITOR  (because of gesture:knock)
+    56.19 s  heard word    stop    (0.98)
+    56.19 s  ACTION CANCEL   (because of word:stop)
+    57.19 s  heard word    stop    (0.81)
+    58.19 s  heard word    stop    (0.97)
+    58.20 s  heard gesture circle  (0.99)
+    59.19 s  heard word    stop    (1.00)
+
+time the board spent on 60 s of stream:
+   MFCC features                5338.6 ms     8.90 % of the time
+   word model                   1278.9 ms     2.13 % of the time
+   gesture model                1188.9 ms     1.98 % of the time
+   detection + door rules          0.8 ms     0.00 % of the time
+   sending results                 3.5 ms     0.01 % of the time
+   framing, CRC, buffers        1922.7 ms     3.20 % of the time
+   TOTAL busy                   9733.5 ms    16.22 %   (the rest: waiting for data)
+bytes: 2,034,013 into the board, 1,948 out of it
+word     recall 0.25 (1/4)  precision 0.02  missed 3  false 55  avg delay -0.258 s
+gesture  recall 1.00 (7/7)  precision 0.88  missed 0  false 1  avg delay 0.855 s
+ACTIONS  recall 0.55 (6/11)  precision 0.55  missed 5  wrong/extra 5  avg delay 0.905 s  false wake-ups per streamed hour 0.0
+   cancel   0/1 correct, 5 false
+   dnd      1/1 correct, 0 false
+   message  0/3 correct, 0 false
+   ring     0/1 correct, 0 false
+   visitor  5/5 correct, 0 false
+VALID run, saved run_04_demo_domain_shift.json

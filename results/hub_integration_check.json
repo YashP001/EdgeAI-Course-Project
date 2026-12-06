@@ -1,0 +1,106 @@
+{
+  "start": {
+    "message": "team 4: battery model via A1 server http://127.0.0.1:8001; days left at the start of the day: 115.6",
+    "battery_ok": true
+  },
+  "events": [
+    {
+      "action": "visitor",
+      "reply": "A possible visitor was detected from a wave or knock. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": false,
+      "notified": true,
+      "timings_ms": {
+        "battery": 7.3,
+        "reply": 0.0,
+        "total": 7.6
+      }
+    },
+    {
+      "action": "dnd",
+      "reply": "Do not disturb is ON: rings and messages are held, urgent visitors still get through. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 5.2,
+        "reply": 0.0,
+        "total": 5.4
+      }
+    },
+    {
+      "action": "ring",
+      "reply": "Ring request logged while do not disturb is on; notification held. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 5.3,
+        "reply": 0.0,
+        "total": 5.5
+      }
+    },
+    {
+      "action": "message",
+      "reply": "Message request logged while do not disturb is on; notification held. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": true,
+      "notified": false,
+      "timings_ms": {
+        "battery": 5.5,
+        "reply": 0.0,
+        "total": 6.0
+      }
+    },
+    {
+      "action": "urgent",
+      "reply": "An urgent gesture was detected at the door. Please check when safe. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": true,
+      "notified": true,
+      "timings_ms": {
+        "battery": 6.3,
+        "reply": 0.0,
+        "total": 6.5
+      }
+    },
+    {
+      "action": "dnd",
+      "reply": "Do not disturb is OFF. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": false,
+      "notified": false,
+      "timings_ms": {
+        "battery": 5.9,
+        "reply": 0.0,
+        "total": 6.1
+      }
+    },
+    {
+      "action": "ring",
+      "reply": "A ring request was detected at the door. Battery estimate: about 106 days left.",
+      "reply_source": "template",
+      "days_left": 105.6,
+      "battery_source": "A1 server http://127.0.0.1:8001",
+      "dnd": false,
+      "notified": true,
+      "timings_ms": {
+        "battery": 4.9,
+        "reply": 0.0,
+        "total": 5.2
+      }
+    }
+  ]
+}

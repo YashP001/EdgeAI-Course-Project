@@ -1,0 +1,139 @@
+word model team04_word_qat8 (int8, sram, c) | gesture model team04_gesture_ptq8 (int8, sram, c)
+SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.600 gest_need=2 gest_cool=2.00 awake=6.00
+hub: team 4: battery model via A1 server http://127.0.0.1:8001; days left at the start of the day: 77.8
+playing 300 s of the door at 1.0x ...
+     3.00 s  heard gesture wave    (0.97)
+     3.00 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 72 days left.  [battery 72.4 days, 7 ms after the board decided]
+     6.39 s  heard word    on      (1.00)
+     6.39 s  ACTION MESSAGE  (because of word:on)
+           hub: A request to leave a message was detected at the door. Battery estimate: about 72 days left.  [battery 72.4 days, 16 ms after the board decided]
+    14.00 s  heard gesture wave    (0.99)
+    14.00 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 68 days left.  [battery 68.5 days, 24 ms after the board decided]
+    17.19 s  heard word    stop    (1.00)
+    17.19 s  ACTION CANCEL   (because of word:stop)
+           hub: A cancellation was detected; the current request is closed. Battery estimate: about 68 days left.  [battery 68.5 days, 25 ms after the board decided]
+    26.60 s  heard gesture wave    (0.67)
+    26.60 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 65 days left.  [battery 65.4 days, 20 ms after the board decided]
+    28.99 s  heard word    on      (1.00)
+    28.99 s  ACTION MESSAGE  (because of word:on)
+           hub: A request to leave a message was detected at the door. Battery estimate: about 65 days left.  [battery 65.4 days, 12 ms after the board decided]
+    36.20 s  heard gesture wave    (1.00)
+    36.20 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 63 days left.  [battery 62.8 days, 12 ms after the board decided]
+    38.99 s  heard word    go      (0.99)
+    38.99 s  ACTION RING     (because of word:go)
+           hub: A ring request was detected at the door. Battery estimate: about 63 days left.  [battery 62.8 days, 11 ms after the board decided]
+    46.60 s  heard gesture tilt    (1.00)
+    46.60 s  ACTION DND      (because of gesture:tilt)
+           hub: Do not disturb is ON: rings and messages are held, urgent visitors still get through. Battery estimate: about 63 days left.  [battery 62.8 days, 9 ms after the board decided]
+    48.60 s  heard gesture tilt    (1.00)
+    48.60 s  ACTION DND      (because of gesture:tilt)
+           hub: Do not disturb is OFF. Battery estimate: about 63 days left.  [battery 62.8 days, 19 ms after the board decided]
+    55.60 s  heard gesture knock   (0.76)
+    55.60 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 59 days left.  [battery 59.1 days, 14 ms after the board decided]
+    58.20 s  heard gesture circle  (1.00)
+    58.20 s  ACTION MESSAGE  (because of gesture:circle)
+           hub: A request to leave a message was detected at the door. Battery estimate: about 59 days left.  [battery 59.1 days, 16 ms after the board decided]
+    65.00 s  heard gesture wave    (0.99)
+    65.00 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 55 days left.  [battery 55.3 days, 31 ms after the board decided]
+    67.00 s  heard gesture wave    (1.00)
+    67.00 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 52 days left.  [battery 52.0 days, 10 ms after the board decided]
+    68.79 s  heard word    stop    (0.98)
+    68.79 s  ACTION CANCEL   (because of word:stop)
+           hub: A cancellation was detected; the current request is closed. Battery estimate: about 52 days left.  [battery 52.0 days, 10 ms after the board decided]
+    78.60 s  heard gesture knock   (0.90)
+    78.60 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 50 days left.  [battery 50.1 days, 12 ms after the board decided]
+    81.19 s  heard word    on      (1.00)
+    81.19 s  ACTION MESSAGE  (because of word:on)
+           hub: A request to leave a message was detected at the door. Battery estimate: about 50 days left.  [battery 50.1 days, 7 ms after the board decided]
+    94.00 s  heard gesture knock   (0.60)
+    94.00 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 47 days left.  [battery 46.9 days, 28 ms after the board decided]
+   106.79 s  heard word    on      (1.00)
+   112.79 s  heard word    off     (1.00)
+   120.39 s  heard word    go      (1.00)
+   121.59 s  heard word    go      (1.00)
+   126.80 s  heard gesture tilt    (1.00)
+   126.80 s  ACTION DND      (because of gesture:tilt)
+           hub: Do not disturb is ON: rings and messages are held, urgent visitors still get through. Battery estimate: about 47 days left.  [battery 46.9 days, 15 ms after the board decided]
+   129.00 s  heard gesture shake   (0.99)
+   141.80 s  heard gesture wave    (0.68)
+   141.80 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 45 days left.  [battery 44.9 days, 12 ms after the board decided]
+   144.19 s  heard word    off     (1.00)
+   144.19 s  ACTION CANCEL   (because of word:off)
+           hub: A cancellation was detected; the current request is closed. Battery estimate: about 45 days left.  [battery 44.9 days, 12 ms after the board decided]
+   155.60 s  heard gesture circle  (0.96)
+   157.60 s  heard gesture circle  (0.98)
+   165.19 s  heard word    stop    (1.00)
+   174.40 s  heard gesture tilt    (1.00)
+   174.40 s  ACTION DND      (because of gesture:tilt)
+           hub: Do not disturb is OFF. Battery estimate: about 45 days left.  [battery 44.9 days, 13 ms after the board decided]
+   186.80 s  heard gesture wave    (0.73)
+   186.80 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 42 days left.  [battery 42.4 days, 10 ms after the board decided]
+   199.59 s  heard word    go      (1.00)
+   207.00 s  heard gesture knock   (0.97)
+   207.00 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 41 days left.  [battery 41.0 days, 6 ms after the board decided]
+   210.40 s  heard gesture shake   (0.71)
+   210.40 s  ACTION URGENT   (because of gesture:shake)
+           hub: An urgent gesture was detected at the door. Please check when safe. Battery estimate: about 41 days left.  [battery 41.0 days, 12 ms after the board decided]
+   212.40 s  heard gesture wave    (0.99)
+   212.40 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 39 days left.  [battery 39.3 days, 9 ms after the board decided]
+   218.20 s  heard gesture wave    (0.94)
+   218.20 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 38 days left.  [battery 37.7 days, 9 ms after the board decided]
+   221.99 s  heard word    stop    (1.00)
+   221.99 s  ACTION CANCEL   (because of word:stop)
+           hub: A cancellation was detected; the current request is closed. Battery estimate: about 38 days left.  [battery 37.7 days, 37 ms after the board decided]
+   231.40 s  heard gesture wave    (0.99)
+   231.40 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 36 days left.  [battery 36.1 days, 12 ms after the board decided]
+   235.39 s  heard word    on      (1.00)
+   235.39 s  ACTION MESSAGE  (because of word:on)
+           hub: A request to leave a message was detected at the door. Battery estimate: about 36 days left.  [battery 36.1 days, 10 ms after the board decided]
+   243.40 s  heard gesture knock   (0.75)
+   243.40 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 34 days left.  [battery 34.5 days, 15 ms after the board decided]
+   254.40 s  heard gesture wave    (1.00)
+   254.40 s  ACTION VISITOR  (because of gesture:wave)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 33 days left.  [battery 33.4 days, 6 ms after the board decided]
+   258.19 s  heard word    off     (1.00)
+   258.19 s  ACTION CANCEL   (because of word:off)
+           hub: A cancellation was detected; the current request is closed. Battery estimate: about 33 days left.  [battery 33.4 days, 8 ms after the board decided]
+   276.00 s  heard gesture tilt    (1.00)
+   276.00 s  ACTION DND      (because of gesture:tilt)
+           hub: Do not disturb is ON: rings and messages are held, urgent visitors still get through. Battery estimate: about 33 days left.  [battery 33.4 days, 11 ms after the board decided]
+   278.20 s  heard gesture knock   (0.98)
+   278.20 s  ACTION VISITOR  (because of gesture:knock)
+           hub: A possible visitor was detected from a wave or knock. Battery estimate: about 32 days left.  [battery 32.3 days, 17 ms after the board decided]
+
+time the board spent on 300 s of stream:
+   MFCC features               26703.4 ms     8.90 % of the time
+   word model                   5461.9 ms     1.82 % of the time
+   gesture model                5141.2 ms     1.71 % of the time
+   detection + door rules          4.1 ms     0.00 % of the time
+   sending results                 3.5 ms     0.00 % of the time
+   framing, CRC, buffers        9549.5 ms     3.18 % of the time
+   TOTAL busy                  46863.6 ms    15.62 %   (the rest: waiting for data)
+bytes: 10,170,013 into the board, 1,888 out of it
+hub: 35 replies, 14 ms average from the board's decision to the reply (max 37 ms)
+word     recall 0.81 (13/16)  precision 0.81  missed 3  false 3  avg delay 0.529 s
+gesture  recall 0.91 (21/23)  precision 0.75  missed 2  false 7  avg delay 0.578 s
+ACTIONS  recall 0.83 (30/36)  precision 0.86  missed 6  wrong/extra 5  avg delay 0.59 s  false wake-ups per streamed hour 36.0
+   cancel   5/5 correct, 0 false
+   dnd      3/3 correct, 2 false
+   message  5/6 correct, 0 false
+   ring     1/4 correct, 0 false
+   urgent   1/1 correct, 0 false
+   visitor  15/17 correct, 3 false
+VALID run, saved run_04_frozen_final.json

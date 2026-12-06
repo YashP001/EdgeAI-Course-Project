@@ -1,0 +1,29 @@
+board: 240 MHz, ESP-NN yes, SRAM free 242,628 B (largest block 184,308), PSRAM free 8,080,204 B
+
+word model 'team04_word_qat8': int8, 43,416 bytes of weights and biases
+   place  kernel   warm us   cold us
+   flash  c         4316.0    4323.0
+   flash  ansi      3045.9    3052.5
+   flash  simd      2230.8    2237.6
+   sram   c         3647.3    3656.6
+   sram   ansi      2381.9    2390.7
+   sram   simd       823.3     832.2
+   psram  c         4128.2    4133.1
+   psram  ansi      2856.0    2859.8
+   psram  simd      1353.2    1357.2
+   as configured (sram, c, hop 10): 5 runs/s x 3647 us = 1.82 % of the processor
+
+gesture model 'team04_gesture_ptq8': int8, 41,048 bytes of weights and biases
+   place  kernel   warm us   cold us
+   flash  c         4060.9    4064.9
+   flash  ansi      2850.7    2854.4
+   flash  simd      2070.1    2073.8
+   sram   c         3421.6    3429.2
+   sram   ansi      2225.9    2232.1
+   sram   simd       740.7     746.7
+   psram  c         3874.6    3880.8
+   psram  ansi      2672.2    2674.9
+   psram  simd      1240.3    1243.1
+   as configured (sram, c, hop 10): 5 runs/s x 3422 us = 1.71 % of the processor
+
+saved board_check.json

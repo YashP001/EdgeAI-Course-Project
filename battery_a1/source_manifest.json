@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/YashP001/EdgeAI",
+  "team": 4,
+  "files": {
+    "app/main.py": "f1324b92fc5f10e30ef937d7598605b250cc5af5880955dd448b8a58935e88a4",
+    "app/metrics.py": "e1feeaf9872cadb5dddf4262c83d43910a58809276b42e3eb6da41ecfed92ca0",
+    "app/model.py": "8759b401c69da30a095dd693b0f022e12b3d87a8c91314c07eaa332324c5926d",
+    "app/validation.py": "ad95ab60a72582fc7b45bab9a330c4e98b43ad37c07c1398f65a94e1851d8b93",
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model/config.json": "463dfa0e86bf7cfd8af0963c10cf97042ef3e249785090e6c5da046c73b0f02d",
+    "model/model.pt": "d49f393ace9c9809eaaf432ea2f2048020b2cc3e25660282e52cd248a24b0ec4"
+  }
+}

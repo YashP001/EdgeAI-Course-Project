@@ -1,0 +1,9 @@
+E:\Edgeainew\final submission\edge_ai_project\.venv\Lib\site-packages\nbformat\validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+E:\Edgeainew\final submission\edge_ai_project\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+scene_04_day2: 300 s, 4,800,000 audio samples, 15,000 motion samples
+  38 events (12 words, 26 gestures), 2 chatter words
+  actions the doorbell should take: {'dnd': 2, 'visitor': 19, 'message': 6, 'cancel': 3, 'urgent': 3, 'ring': 2}
+Executed 17 cells with outputs.

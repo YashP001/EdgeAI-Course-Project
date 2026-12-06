@@ -1,0 +1,29 @@
+{
+  "team": 4,
+  "word_method": "qat",
+  "word_bits": 8,
+  "gesture_method": "ptq",
+  "gesture_bits": 8,
+  "word_train_shape": [
+    720,
+    49,
+    13
+  ],
+  "word_test_shape": [
+    72,
+    49,
+    13
+  ],
+  "gesture_train_shape": [
+    600,
+    100,
+    6
+  ],
+  "gesture_test_shape": [
+    120,
+    100,
+    6
+  ],
+  "word_sha256": "ad8884b8f2531c04737f1a736265125b8d983ea544db163f35cb7b99650775ae",
+  "gesture_sha256": "8ded6ecc2cb45e8d124eec94b20b659aba445621a34726f780998928af1eacf8"
+}

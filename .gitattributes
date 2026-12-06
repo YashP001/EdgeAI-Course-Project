@@ -1,0 +1,17 @@
+* text=auto
+reference/** -text
+team_audio.py -text
+team_motion.py -text
+features.py -text
+door_scene.py -text
+export_model.py -text
+score_scene.py -text
+board_check.py -text
+requirements.txt -text
+TEAMS.csv -text
+doorbell_system/** -text
+*.npz binary
+*.png binary
+*.pdf binary
+*.ipynb -text
+battery_a1/** -text

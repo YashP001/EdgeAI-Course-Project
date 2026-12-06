@@ -1,0 +1,1263 @@
+{
+  "team": 4,
+  "models": {
+    "word": {
+      "correct": 62,
+      "total": 72,
+      "accuracy": 0.8611111111111112,
+      "labels": [
+        "on",
+        "off",
+        "stop",
+        "go",
+        "_unknown",
+        "_silence"
+      ]
+    },
+    "gesture": {
+      "correct": 113,
+      "total": 120,
+      "accuracy": 0.9416666666666667,
+      "labels": [
+        "idle",
+        "wave",
+        "circle",
+        "shake",
+        "knock",
+        "tilt"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "day": 1,
+      "mode": "baseline",
+      "file": "run_04_frozen_baseline.json",
+      "score": {
+        "word": {
+          "true": 16,
+          "found": 16,
+          "correct": 13,
+          "missed": 3,
+          "false": 3,
+          "recall": 0.812,
+          "precision": 0.812,
+          "latency_avg_s": 0.529,
+          "missed_list": [
+            [
+              97.198,
+              "go"
+            ],
+            [
+              176.134,
+              "go"
+            ],
+            [
+              245.402,
+              "go"
+            ]
+          ],
+          "false_list": [
+            [
+              120.39,
+              "go"
+            ],
+            [
+              121.59,
+              "go"
+            ],
+            [
+              199.59,
+              "go"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 23,
+          "found": 23,
+          "correct": 17,
+          "missed": 6,
+          "false": 6,
+          "recall": 0.739,
+          "precision": 0.739,
+          "latency_avg_s": 0.616,
+          "missed_list": [
+            [
+              25.684,
+              "wave"
+            ],
+            [
+              54.154,
+              "knock"
+            ],
+            [
+              77.831,
+              "knock"
+            ],
+            [
+              152.745,
+              "knock"
+            ],
+            [
+              173.205,
+              "wave"
+            ],
+            [
+              185.272,
+              "wave"
+            ]
+          ],
+          "false_list": [
+            [
+              48.6,
+              "tilt"
+            ],
+            [
+              79.2,
+              "circle"
+            ],
+            [
+              129.0,
+              "shake"
+            ],
+            [
+              157.8,
+              "circle"
+            ],
+            [
+              174.4,
+              "tilt"
+            ],
+            [
+              278.2,
+              "knock"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 36,
+          "taken": 26,
+          "correct": 23,
+          "missed": 13,
+          "false": 3,
+          "recall": 0.639,
+          "precision": 0.885,
+          "latency_avg_s": 0.612,
+          "per_action": {
+            "cancel": {
+              "true": 5,
+              "correct": 5,
+              "false": 0
+            },
+            "dnd": {
+              "true": 3,
+              "correct": 3,
+              "false": 2
+            },
+            "message": {
+              "true": 6,
+              "correct": 2,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 1,
+              "false": 0
+            },
+            "urgent": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "visitor": {
+              "true": 17,
+              "correct": 11,
+              "false": 1
+            }
+          },
+          "missed_list": [
+            [
+              25.684,
+              "visitor"
+            ],
+            [
+              28.366,
+              "message"
+            ],
+            [
+              54.154,
+              "visitor"
+            ],
+            [
+              57.648,
+              "message"
+            ],
+            [
+              77.831,
+              "visitor"
+            ],
+            [
+              80.595,
+              "message"
+            ],
+            [
+              97.198,
+              "ring"
+            ],
+            [
+              152.745,
+              "visitor"
+            ],
+            [
+              155.764,
+              "message"
+            ],
+            [
+              173.205,
+              "visitor"
+            ],
+            [
+              176.134,
+              "ring"
+            ],
+            [
+              185.272,
+              "visitor"
+            ],
+            [
+              245.402,
+              "ring"
+            ]
+          ],
+          "false_list": [
+            [
+              48.6,
+              "dnd"
+            ],
+            [
+              174.4,
+              "dnd"
+            ],
+            [
+              278.2,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 12.0
+      },
+      "events_agreement": {
+        "board": 39,
+        "twin": 39,
+        "matched_in_order_within_2ms": 39
+      },
+      "actions_agreement": {
+        "board": 26,
+        "twin": 26,
+        "matched_in_order_within_2ms": 26
+      },
+      "summary": {
+        "why": "end",
+        "audio_samples": 4800000,
+        "imu_samples": 15000,
+        "frames_ok": 30001,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "missing_frames": 0,
+        "feat_frames": 14999,
+        "feat_avg_us": 1780,
+        "feat_max_us": 1962,
+        "feat_total_us": 26703199,
+        "word_runs": 1496,
+        "word_avg_us": 3650,
+        "word_max_us": 3693,
+        "word_total_us": 5461573,
+        "gest_runs": 1491,
+        "gest_avg_us": 3448,
+        "gest_max_us": 3468,
+        "gest_total_us": 5141204,
+        "detect_total_us": 4110,
+        "detect_max_us": 6,
+        "send_total_us": 2858,
+        "busy_total_us": 46860308,
+        "events": 39,
+        "actions": 26,
+        "bytes_in": 10170013,
+        "bytes_out": 1573,
+        "wall_ms": 300005
+      },
+      "stage_seconds": {
+        "MFCC": 26.703199,
+        "word": 5.461573,
+        "gesture": 5.141204,
+        "rules": 0.00411,
+        "sending": 0.002858,
+        "framing": 9.547364000000002
+      },
+      "busy_share": 0.1562010266666667,
+      "bytes_in": 10170013,
+      "bytes_out_event_action": 1573,
+      "bytes_out_including_summary": 2051,
+      "bytes_out_method": "Validated V/C frame counts plus reconstructed S payload length; excludes physical USB packet overhead.",
+      "latency_ms": {
+        "battery": {
+          "mean": 10.476923076923077,
+          "max": 60.6
+        },
+        "reply": {
+          "mean": 0.0038461538461538464,
+          "max": 0.1
+        },
+        "total": {
+          "mean": 10.711538461538462,
+          "max": 60.8
+        },
+        "decision_to_reply_ms": {
+          "mean": 16.546153846153846,
+          "max": 63.6
+        }
+      },
+      "energy_estimate": {
+        "idle_j": 65.241,
+        "incremental_by_stage_j": {
+          "MFCC": 1.9386522474,
+          "word": 0.39651019979999996,
+          "gesture": 0.3732514104,
+          "rules": 0.000298386,
+          "sending": 0.00020749079999999998,
+          "framing": 0.6931386264000001
+        },
+        "total_j": 68.6430583608
+      },
+      "hub_replies": 26,
+      "visitors": 12,
+      "held": 0,
+      "battery_first": 72.4,
+      "battery_last": 41.0,
+      "laptop_wall_s": 300.0,
+      "late_max_s": 0.007
+    },
+    {
+      "day": 1,
+      "mode": "final",
+      "file": "run_04_frozen_final.json",
+      "score": {
+        "word": {
+          "true": 16,
+          "found": 16,
+          "correct": 13,
+          "missed": 3,
+          "false": 3,
+          "recall": 0.812,
+          "precision": 0.812,
+          "latency_avg_s": 0.529,
+          "missed_list": [
+            [
+              97.198,
+              "go"
+            ],
+            [
+              176.134,
+              "go"
+            ],
+            [
+              245.402,
+              "go"
+            ]
+          ],
+          "false_list": [
+            [
+              120.39,
+              "go"
+            ],
+            [
+              121.59,
+              "go"
+            ],
+            [
+              199.59,
+              "go"
+            ]
+          ]
+        },
+        "gesture": {
+          "true": 23,
+          "found": 28,
+          "correct": 21,
+          "missed": 2,
+          "false": 7,
+          "recall": 0.913,
+          "precision": 0.75,
+          "latency_avg_s": 0.578,
+          "missed_list": [
+            [
+              152.745,
+              "knock"
+            ],
+            [
+              173.205,
+              "wave"
+            ]
+          ],
+          "false_list": [
+            [
+              48.6,
+              "tilt"
+            ],
+            [
+              67.0,
+              "wave"
+            ],
+            [
+              129.0,
+              "shake"
+            ],
+            [
+              157.6,
+              "circle"
+            ],
+            [
+              174.4,
+              "tilt"
+            ],
+            [
+              212.4,
+              "wave"
+            ],
+            [
+              278.2,
+              "knock"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 36,
+          "taken": 35,
+          "correct": 30,
+          "missed": 6,
+          "false": 5,
+          "recall": 0.833,
+          "precision": 0.857,
+          "latency_avg_s": 0.59,
+          "per_action": {
+            "cancel": {
+              "true": 5,
+              "correct": 5,
+              "false": 0
+            },
+            "dnd": {
+              "true": 3,
+              "correct": 3,
+              "false": 2
+            },
+            "message": {
+              "true": 6,
+              "correct": 5,
+              "false": 0
+            },
+            "ring": {
+              "true": 4,
+              "correct": 1,
+              "false": 0
+            },
+            "urgent": {
+              "true": 1,
+              "correct": 1,
+              "false": 0
+            },
+            "visitor": {
+              "true": 17,
+              "correct": 15,
+              "false": 3
+            }
+          },
+          "missed_list": [
+            [
+              97.198,
+              "ring"
+            ],
+            [
+              152.745,
+              "visitor"
+            ],
+            [
+              155.764,
+              "message"
+            ],
+            [
+              173.205,
+              "visitor"
+            ],
+            [
+              176.134,
+              "ring"
+            ],
+            [
+              245.402,
+              "ring"
+            ]
+          ],
+          "false_list": [
+            [
+              48.6,
+              "dnd"
+            ],
+            [
+              67.0,
+              "visitor"
+            ],
+            [
+              174.4,
+              "dnd"
+            ],
+            [
+              212.4,
+              "visitor"
+            ],
+            [
+              278.2,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 36.0
+      },
+      "events_agreement": {
+        "board": 44,
+        "twin": 44,
+        "matched_in_order_within_2ms": 44
+      },
+      "actions_agreement": {
+        "board": 35,
+        "twin": 35,
+        "matched_in_order_within_2ms": 35
+      },
+      "summary": {
+        "why": "end",
+        "audio_samples": 4800000,
+        "imu_samples": 15000,
+        "frames_ok": 30001,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "missing_frames": 0,
+        "feat_frames": 14999,
+        "feat_avg_us": 1780,
+        "feat_max_us": 1957,
+        "feat_total_us": 26703413,
+        "word_runs": 1496,
+        "word_avg_us": 3650,
+        "word_max_us": 3697,
+        "word_total_us": 5461855,
+        "gest_runs": 1491,
+        "gest_avg_us": 3448,
+        "gest_max_us": 3519,
+        "gest_total_us": 5141239,
+        "detect_total_us": 4098,
+        "detect_max_us": 6,
+        "send_total_us": 3456,
+        "busy_total_us": 46863605,
+        "events": 44,
+        "actions": 35,
+        "bytes_in": 10170013,
+        "bytes_out": 1888,
+        "wall_ms": 300006
+      },
+      "stage_seconds": {
+        "MFCC": 26.703413,
+        "word": 5.461855,
+        "gesture": 5.141239,
+        "rules": 0.004098,
+        "sending": 0.003456,
+        "framing": 9.549543999999997
+      },
+      "busy_share": 0.15621201666666668,
+      "bytes_in": 10170013,
+      "bytes_out_event_action": 1888,
+      "bytes_out_including_summary": 2366,
+      "bytes_out_method": "Validated V/C frame counts plus reconstructed S payload length; excludes physical USB packet overhead.",
+      "latency_ms": {
+        "battery": {
+          "mean": 8.102857142857143,
+          "max": 26.4
+        },
+        "reply": {
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "total": {
+          "mean": 8.348571428571429,
+          "max": 26.6
+        },
+        "decision_to_reply_ms": {
+          "mean": 14.254285714285714,
+          "max": 37.3
+        }
+      },
+      "energy_estimate": {
+        "idle_j": 65.241,
+        "incremental_by_stage_j": {
+          "MFCC": 1.9386677838,
+          "word": 0.396530673,
+          "gesture": 0.37325395139999995,
+          "rules": 0.00029751479999999997,
+          "sending": 0.0002509056,
+          "framing": 0.6932968943999998
+        },
+        "total_j": 68.643297723
+      },
+      "hub_replies": 35,
+      "visitors": 18,
+      "held": 0,
+      "battery_first": 72.4,
+      "battery_last": 32.3,
+      "laptop_wall_s": 300.0,
+      "late_max_s": 0.0
+    },
+    {
+      "day": 2,
+      "mode": "baseline",
+      "file": "run_04_day2_frozen_baseline.json",
+      "score": {
+        "word": {
+          "true": 12,
+          "found": 11,
+          "correct": 11,
+          "missed": 1,
+          "false": 0,
+          "recall": 0.917,
+          "precision": 1.0,
+          "latency_avg_s": 0.537,
+          "missed_list": [
+            [
+              95.463,
+              "go"
+            ]
+          ],
+          "false_list": []
+        },
+        "gesture": {
+          "true": 26,
+          "found": 25,
+          "correct": 21,
+          "missed": 5,
+          "false": 4,
+          "recall": 0.808,
+          "precision": 0.84,
+          "latency_avg_s": 0.503,
+          "missed_list": [
+            [
+              9.147,
+              "knock"
+            ],
+            [
+              20.662,
+              "tilt"
+            ],
+            [
+              58.528,
+              "knock"
+            ],
+            [
+              141.242,
+              "knock"
+            ],
+            [
+              189.405,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              4.8,
+              "shake"
+            ],
+            [
+              21.0,
+              "circle"
+            ],
+            [
+              23.2,
+              "knock"
+            ],
+            [
+              216.2,
+              "wave"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 35,
+          "taken": 28,
+          "correct": 26,
+          "missed": 9,
+          "false": 2,
+          "recall": 0.743,
+          "precision": 0.929,
+          "latency_avg_s": 0.52,
+          "per_action": {
+            "cancel": {
+              "true": 3,
+              "correct": 3,
+              "false": 0
+            },
+            "dnd": {
+              "true": 2,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 6,
+              "correct": 3,
+              "false": 0
+            },
+            "ring": {
+              "true": 2,
+              "correct": 2,
+              "false": 0
+            },
+            "urgent": {
+              "true": 3,
+              "correct": 2,
+              "false": 0
+            },
+            "visitor": {
+              "true": 19,
+              "correct": 15,
+              "false": 2
+            }
+          },
+          "missed_list": [
+            [
+              9.147,
+              "visitor"
+            ],
+            [
+              12.069,
+              "message"
+            ],
+            [
+              20.662,
+              "dnd"
+            ],
+            [
+              58.528,
+              "visitor"
+            ],
+            [
+              62.224,
+              "message"
+            ],
+            [
+              141.242,
+              "visitor"
+            ],
+            [
+              144.58,
+              "urgent"
+            ],
+            [
+              189.405,
+              "visitor"
+            ],
+            [
+              193.077,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              23.2,
+              "visitor"
+            ],
+            [
+              216.2,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 24.0
+      },
+      "events_agreement": {
+        "board": 36,
+        "twin": 36,
+        "matched_in_order_within_2ms": 36
+      },
+      "actions_agreement": {
+        "board": 28,
+        "twin": 28,
+        "matched_in_order_within_2ms": 28
+      },
+      "summary": {
+        "why": "end",
+        "audio_samples": 4800000,
+        "imu_samples": 15000,
+        "frames_ok": 30001,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "missing_frames": 0,
+        "feat_frames": 14999,
+        "feat_avg_us": 1780,
+        "feat_max_us": 1963,
+        "feat_total_us": 26703334,
+        "word_runs": 1496,
+        "word_avg_us": 3650,
+        "word_max_us": 3701,
+        "word_total_us": 5461587,
+        "gest_runs": 1491,
+        "gest_avg_us": 3446,
+        "gest_max_us": 3455,
+        "gest_total_us": 5139022,
+        "detect_total_us": 4097,
+        "detect_max_us": 7,
+        "send_total_us": 2806,
+        "busy_total_us": 46860987,
+        "events": 36,
+        "actions": 28,
+        "bytes_in": 10170013,
+        "bytes_out": 1532,
+        "wall_ms": 300006
+      },
+      "stage_seconds": {
+        "MFCC": 26.703334,
+        "word": 5.461587,
+        "gesture": 5.139022,
+        "rules": 0.004097,
+        "sending": 0.002806,
+        "framing": 9.550141000000004
+      },
+      "busy_share": 0.15620329,
+      "bytes_in": 10170013,
+      "bytes_out_event_action": 1532,
+      "bytes_out_including_summary": 2010,
+      "bytes_out_method": "Validated V/C frame counts plus reconstructed S payload length; excludes physical USB packet overhead.",
+      "latency_ms": {
+        "battery": {
+          "mean": 8.575,
+          "max": 31.7
+        },
+        "reply": {
+          "mean": 0.0035714285714285718,
+          "max": 0.1
+        },
+        "total": {
+          "mean": 8.857142857142858,
+          "max": 32.1
+        },
+        "decision_to_reply_ms": {
+          "mean": 14.714285714285714,
+          "max": 39.2
+        }
+      },
+      "energy_estimate": {
+        "idle_j": 65.241,
+        "incremental_by_stage_j": {
+          "MFCC": 1.9386620484000001,
+          "word": 0.39651121619999996,
+          "gesture": 0.3730929972,
+          "rules": 0.0002974422,
+          "sending": 0.0002037156,
+          "framing": 0.6933402366000002
+        },
+        "total_j": 68.6431076562
+      },
+      "hub_replies": 28,
+      "visitors": 17,
+      "held": 5,
+      "battery_first": 82.7,
+      "battery_last": 32.4,
+      "laptop_wall_s": 300.0,
+      "late_max_s": 0.0
+    },
+    {
+      "day": 2,
+      "mode": "final",
+      "file": "run_04_day2_frozen_final.json",
+      "score": {
+        "word": {
+          "true": 12,
+          "found": 11,
+          "correct": 11,
+          "missed": 1,
+          "false": 0,
+          "recall": 0.917,
+          "precision": 1.0,
+          "latency_avg_s": 0.537,
+          "missed_list": [
+            [
+              95.463,
+              "go"
+            ]
+          ],
+          "false_list": []
+        },
+        "gesture": {
+          "true": 26,
+          "found": 28,
+          "correct": 23,
+          "missed": 3,
+          "false": 5,
+          "recall": 0.885,
+          "precision": 0.821,
+          "latency_avg_s": 0.487,
+          "missed_list": [
+            [
+              9.147,
+              "knock"
+            ],
+            [
+              20.662,
+              "tilt"
+            ],
+            [
+              189.405,
+              "knock"
+            ]
+          ],
+          "false_list": [
+            [
+              4.8,
+              "shake"
+            ],
+            [
+              20.8,
+              "circle"
+            ],
+            [
+              23.2,
+              "knock"
+            ],
+            [
+              147.0,
+              "knock"
+            ],
+            [
+              216.2,
+              "wave"
+            ]
+          ]
+        },
+        "actions": {
+          "true": 35,
+          "taken": 33,
+          "correct": 30,
+          "missed": 5,
+          "false": 3,
+          "recall": 0.857,
+          "precision": 0.909,
+          "latency_avg_s": 0.498,
+          "per_action": {
+            "cancel": {
+              "true": 3,
+              "correct": 3,
+              "false": 0
+            },
+            "dnd": {
+              "true": 2,
+              "correct": 1,
+              "false": 0
+            },
+            "message": {
+              "true": 6,
+              "correct": 4,
+              "false": 0
+            },
+            "ring": {
+              "true": 2,
+              "correct": 2,
+              "false": 0
+            },
+            "urgent": {
+              "true": 3,
+              "correct": 3,
+              "false": 0
+            },
+            "visitor": {
+              "true": 19,
+              "correct": 17,
+              "false": 3
+            }
+          },
+          "missed_list": [
+            [
+              9.147,
+              "visitor"
+            ],
+            [
+              12.069,
+              "message"
+            ],
+            [
+              20.662,
+              "dnd"
+            ],
+            [
+              189.405,
+              "visitor"
+            ],
+            [
+              193.077,
+              "message"
+            ]
+          ],
+          "false_list": [
+            [
+              23.2,
+              "visitor"
+            ],
+            [
+              147.0,
+              "visitor"
+            ],
+            [
+              216.2,
+              "visitor"
+            ]
+          ]
+        },
+        "false_wakes_per_hour": 36.0
+      },
+      "events_agreement": {
+        "board": 39,
+        "twin": 39,
+        "matched_in_order_within_2ms": 39
+      },
+      "actions_agreement": {
+        "board": 33,
+        "twin": 33,
+        "matched_in_order_within_2ms": 33
+      },
+      "summary": {
+        "why": "end",
+        "audio_samples": 4800000,
+        "imu_samples": 15000,
+        "frames_ok": 30001,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "missing_frames": 0,
+        "feat_frames": 14999,
+        "feat_avg_us": 1780,
+        "feat_max_us": 1959,
+        "feat_total_us": 26703763,
+        "word_runs": 1496,
+        "word_avg_us": 3650,
+        "word_max_us": 3702,
+        "word_total_us": 5461547,
+        "gest_runs": 1491,
+        "gest_avg_us": 3446,
+        "gest_max_us": 3456,
+        "gest_total_us": 5139096,
+        "detect_total_us": 4154,
+        "detect_max_us": 6,
+        "send_total_us": 3147,
+        "busy_total_us": 46860836,
+        "events": 39,
+        "actions": 33,
+        "bytes_in": 10170013,
+        "bytes_out": 1713,
+        "wall_ms": 300005
+      },
+      "stage_seconds": {
+        "MFCC": 26.703763,
+        "word": 5.461547,
+        "gesture": 5.139096,
+        "rules": 0.004154,
+        "sending": 0.003147,
+        "framing": 9.549129
+      },
+      "busy_share": 0.15620278666666668,
+      "bytes_in": 10170013,
+      "bytes_out_event_action": 1713,
+      "bytes_out_including_summary": 2191,
+      "bytes_out_method": "Validated V/C frame counts plus reconstructed S payload length; excludes physical USB packet overhead.",
+      "latency_ms": {
+        "battery": {
+          "mean": 9.018181818181818,
+          "max": 29.5
+        },
+        "reply": {
+          "mean": 0.0030303030303030303,
+          "max": 0.1
+        },
+        "total": {
+          "mean": 9.254545454545454,
+          "max": 29.6
+        },
+        "decision_to_reply_ms": {
+          "mean": 14.733333333333333,
+          "max": 35.6
+        }
+      },
+      "energy_estimate": {
+        "idle_j": 65.241,
+        "incremental_by_stage_j": {
+          "MFCC": 1.9386931937999998,
+          "word": 0.3965083122,
+          "gesture": 0.37309836960000003,
+          "rules": 0.0003015804,
+          "sending": 0.0002284722,
+          "framing": 0.6932667654
+        },
+        "total_j": 68.6430966936
+      },
+      "hub_replies": 33,
+      "visitors": 20,
+      "held": 6,
+      "battery_first": 82.7,
+      "battery_last": 31.5,
+      "laptop_wall_s": 300.0,
+      "late_max_s": 0.0
+    }
+  ],
+  "runtime": {
+    "word_place": "sram",
+    "gesture_place": "sram",
+    "word_kernel": "c",
+    "gesture_kernel": "c"
+  },
+  "single_change": {
+    "gest_thr": 0.6
+  },
+  "energy_assumptions": {
+    "voltage_v": 3.3,
+    "idle_proxy_ma": 65.9,
+    "active_proxy_ma": 87.9,
+    "idle_w": 0.21747,
+    "active_w": 0.29007,
+    "source": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+    "table": "5-9, pages 67-68, 240 MHz Typ2: single-core 32-bit versus 128-bit data access, other core idle",
+    "interpretation": "Polling baseline and heavier-work proxy. No WAITI, light-sleep or deep-sleep state is claimed. Not measured board power; PSRAM, USB bridge, regulator, LEDs and laptop add consumption."
+  },
+  "memory": {
+    "compiler_symbols": [
+      {
+        "symbol": "door",
+        "bytes": 4,
+        "address": "3fc95800",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "gestDet",
+        "bytes": 20,
+        "address": "3fc95804",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "wordDet",
+        "bytes": 20,
+        "address": "3fc95818",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "S",
+        "bytes": 36,
+        "address": "3fc95870",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "feat",
+        "bytes": 68,
+        "address": "3fc9582c",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "st",
+        "bytes": 96,
+        "address": "3fc99bb8",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "gestRun",
+        "bytes": 136,
+        "address": "3fc9b700",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "wordRun",
+        "bytes": 136,
+        "address": "3fc9b788",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "crcTable",
+        "bytes": 1024,
+        "address": "3fc997b8",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "mlpRun(MlpRun&, float const*, float*)::bufA",
+        "bytes": 1024,
+        "address": "3fc9dc10",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "mlpRun(MlpRun&, float const*, float*)::bufB",
+        "bytes": 1024,
+        "address": "3fc9d810",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "fbuf",
+        "bytes": 1920,
+        "address": "3fc9af7c",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "cmdStream(Stream&)::buf",
+        "bytes": 2061,
+        "address": "3fc98fa8",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "gestWin",
+        "bytes": 2400,
+        "address": "3fc99c24",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "wordWin",
+        "bytes": 2548,
+        "address": "3fc9a584",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "mlpRun(MlpRun&, float const*, float*)::bufA",
+        "bytes": 4096,
+        "address": "3fc9c810",
+        "region": "internal SRAM"
+      },
+      {
+        "symbol": "mlpRun(MlpRun&, float const*, float*)::bufB",
+        "bytes": 4096,
+        "address": "3fc9b810",
+        "region": "internal SRAM"
+      }
+    ],
+    "feature_heap_requested_bytes": 52452,
+    "feature_heap_location": "General malloc heap; 41120-byte mel table is expected in PSRAM from the 4096-byte allocator threshold. Pointer regions were not instrumented.",
+    "uart_rx_requested_bytes": 32768,
+    "benchmark_eviction_psram_bytes": 262144,
+    "shared_activation_reserved_bytes": 10240
+  },
+  "host_process_rss_snapshot": [
+    {
+      "kind": "hub",
+      "pid": 11616,
+      "rss_bytes": 4292608
+    },
+    {
+      "kind": "hub",
+      "pid": 11624,
+      "rss_bytes": 17432576
+    },
+    {
+      "kind": "battery",
+      "pid": 12524,
+      "rss_bytes": 4292608
+    },
+    {
+      "kind": "battery",
+      "pid": 26388,
+      "rss_bytes": 27422720
+    }
+  ]
+}

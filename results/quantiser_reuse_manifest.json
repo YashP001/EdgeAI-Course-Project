@@ -1,0 +1,11 @@
+{
+  "source_repository": "https://github.com/YashP001/EdgeAI-Module3-4",
+  "source_notebook": "doorbell_gesture.ipynb",
+  "ast_sha256": {
+    "quantise_tensor": "ef94d6cbb156a3037f7c319e2c8001be5766de50052cd57116e1b0046c04468f",
+    "calibrate": "ca76ab14115e738571a237b5a042dbec7613d5f23642835ee0e6139038b39a91",
+    "quantise": "5943d9c6dd368eb5f978cfeaf1d0c021b9fff3027ac36cf90525a75b7358034c",
+    "int_forward": "81405bf5a880e7497462580761b554715f8e824938c90773c84c55ebb62c25a2",
+    "fake_quant": "37726aaa00267a6c73c958acb5dfe806f10ef83e73993def05acff85a4052b51"
+  }
+}
