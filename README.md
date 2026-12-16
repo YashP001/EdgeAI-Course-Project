@@ -11,7 +11,6 @@ The laptop plays a synthetic day at the door: 16 kHz int16 audio and 50 Hz, six-
 On the prepared laptop, connect one data cable to the board's **COM/UART** port. Close Arduino Serial Monitor and any other program using that port. The final sketch is already uploaded.
 
 ```powershell
-cd 'E:\Edgeainew\FinalProject\edge_ai_project'
 .\.venv\Scripts\python.exe start_system.py --check
 .\.venv\Scripts\python.exe start_system.py --day 1
 ```
