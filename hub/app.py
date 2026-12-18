@@ -32,9 +32,11 @@ import json
 import os
 import sys
 import time
+from typing import Literal
 
 import requests
 from fastapi import FastAPI
+from pydantic import BaseModel, ConfigDict, Field
 
 from hub.reply import make_reply
 
@@ -44,6 +46,21 @@ A1_URL = os.environ.get("A1_URL", "http://127.0.0.1:8001")
 A1_DIR = os.environ.get("A1_DIR")
 A1_MOCK = os.environ.get("A1_MOCK", "0") not in ("0", "", "no")
 _net = None
+
+
+class StartRequest(BaseModel):
+    team: int = Field(ge=1)
+    status: dict[str, float]
+    seconds: float = Field(default=300, gt=0, le=300)
+
+
+class EventRequest(BaseModel):
+    # Keep scene metadata (team, sequence and host timing) in the event log.
+    model_config = ConfigDict(extra="allow")
+
+    t: float = Field(ge=0)
+    action: Literal["visitor", "ring", "message", "cancel", "urgent", "dnd"]
+    cause: str = Field(min_length=1, max_length=64)
 
 
 def battery_days(reading):
@@ -88,9 +105,9 @@ def health():
 
 
 @app.post("/start")
-def start(body: dict):
+def start(body: StartRequest):
     """The scene player calls this first: which team, and the doorbell's status for today."""
-    STATE.update(team=body.get("team"), status=body.get("status", {}), seconds=body.get("seconds", 300),
+    STATE.update(team=body.team, status=body.status, seconds=body.seconds,
                  visitors=0, counts={}, log=[], dnd=False, held=0)
     days, src, _ = battery_days(dict(STATE["status"], rings_per_day=0))
     msg = f"team {STATE['team']}: battery model via {src}; days left at the start of the day: {days}"
@@ -100,10 +117,10 @@ def start(body: dict):
 
 
 @app.post("/event")
-def event(body: dict):
+def event(body: EventRequest):
     """One decision from the doorbell: {t, action, cause}."""
     t_in = time.perf_counter()
-    act = body.get("action")
+    act = body.action
     STATE["counts"][act] = STATE["counts"].get(act, 0) + 1
     if act == "visitor":
         STATE["visitors"] += 1
@@ -115,11 +132,11 @@ def event(body: dict):
     # the 5-minute scene is one compressed day: visitors so far today = rings_per_day for the battery model
     reading = dict(STATE["status"], rings_per_day=STATE["visitors"])
     days, src, battery_ms = battery_days(reading)
-    reply, reply_src, reply_ms = make_reply(act, body.get("cause", ""), days, STATE["visitors"], key)
+    reply, reply_src, reply_ms = make_reply(act, body.cause, days, STATE["visitors"], key)
     out = dict(reply=reply, reply_source=reply_src, days_left=days, battery_source=src, dnd=STATE["dnd"],
                notified=key not in ("held", "dnd_on", "dnd_off"),
                timings_ms=dict(battery=battery_ms, reply=reply_ms, total=round((time.perf_counter() - t_in) * 1000, 1)))
-    STATE["log"].append(dict(body, **out))
+    STATE["log"].append(dict(body.model_dump(), **out))
     return out
 
 
