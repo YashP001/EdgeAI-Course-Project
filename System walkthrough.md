@@ -6,14 +6,14 @@ This guide follows one moment at the door through the whole system, from the lap
 
 1. The big picture
 
- Laptop (play_scene.py)          ESP32-S3 board (doorbell_system.ino)          Laptop hub (hub/)
+  Laptop (play_scene.py)          ESP32-S3 board (doorbell_system.ino)          Laptop hub (hub/)
  ──────────────────────          ────────────────────────────────────          ─────────────────
  16 kHz audio  ─┐                ┌─> MFCC features ─> Word model ─┐
                 ├── UART/CRC ──> │                                ├─> Detectors ─> Door rules ──> action
  50 Hz motion  ─┘                └─> 100×6 window ─> Gesture model┘                                │
                                                                                                     ▼
                                                                   Battery model (A1) + template reply
-
+																  
 The laptop only plays the scene. Every feature, prediction and door decision is made on the board.
 
 2. Step by step
